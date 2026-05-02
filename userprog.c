@@ -1,9 +1,9 @@
 #include <stdio.h>
 
-int function(char *);
+// int function(char *);
 
 int main()
 {
-	function("Hello World\n");
+	printf("Hello World\n");
 	return 0;
 }
